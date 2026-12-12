@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-12T15:55:01Z",
+  "ts": "2026-12-12T16:25:01Z",
   "title": "Gaia Perception \u2014 living sense-scan",
   "gates": {
     "eastGate": {
@@ -36,7 +36,7 @@
     },
     "stalest": {
       "file": "amphiphile.json",
-      "age_h": 166.0
+      "age_h": 166.5
     }
   },
   "intake_flow": {
@@ -50,116 +50,116 @@
     "details": {
       "mushroom-braid": {
         "size": 0,
-        "age_h": 98.9,
+        "age_h": 99.4,
         "healthy": false
       },
       "mushroom-chipmunk-hears": {
-        "size": 31558,
+        "size": 31744,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-compost": {
         "size": 0,
-        "age_h": 98.9,
+        "age_h": 99.4,
         "healthy": false
       },
       "mushroom-create": {
-        "size": 8330,
+        "size": 8379,
         "age_h": 0.4,
         "healthy": true
       },
       "mushroom-curiosity": {
-        "size": 31110,
+        "size": 31293,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-ear": {
-        "size": 101880,
+        "size": 102480,
         "age_h": 0.0,
         "healthy": true
       },
       "mushroom-knome": {
-        "size": 245557,
+        "size": 247010,
         "age_h": 0.4,
         "healthy": true
       },
       "mushroom-learn": {
-        "size": 20910,
+        "size": 21033,
         "age_h": 0.0,
         "healthy": true
       },
       "mushroom-manifest": {
         "size": 0,
-        "age_h": 99.1,
+        "age_h": 99.6,
         "healthy": false
       },
       "mushroom-masticate": {
-        "size": 16562,
+        "size": 16660,
         "age_h": 0.4,
         "healthy": true
       },
       "mushroom-metrics": {
         "size": 0,
-        "age_h": 99.1,
+        "age_h": 99.6,
         "healthy": false
       },
       "mushroom-neuro": {
-        "size": 2172999,
+        "size": 2185801,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-phosphate": {
-        "size": 315165,
+        "size": 317025,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-publish": {
-        "size": 74435,
+        "size": 74695,
         "age_h": 0.4,
         "healthy": true
       },
       "mushroom-rss": {
-        "size": 13265,
+        "size": 13353,
         "age_h": 0.4,
         "healthy": true
       },
       "mushroom-sense-scan": {
-        "size": 239501,
+        "size": 240911,
         "age_h": 0.0,
         "healthy": true
       },
       "mushroom-study": {
-        "size": 31772,
+        "size": 31960,
         "age_h": 0.4,
         "healthy": true
       },
       "mushroom-teach": {
-        "size": 28815,
+        "size": 28985,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-test": {
-        "size": 413972,
-        "age_h": 0.2,
+        "size": 417232,
+        "age_h": 0.0,
         "healthy": true
       },
       "mushroom-thymus": {
-        "size": 262140,
+        "size": 263682,
         "age_h": 0.0,
         "healthy": true
       },
       "mushroom-waterlock": {
-        "size": 489018,
+        "size": 491861,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-wavefold": {
-        "size": 325890,
+        "size": 327807,
         "age_h": 0.1,
         "healthy": true
       },
       "mushroom-willis": {
-        "size": 126252,
+        "size": 127077,
         "age_h": 0.1,
         "healthy": true
       }
