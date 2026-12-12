@@ -1,14 +1,14 @@
 {
-  "ts": "2026-12-12T16:28:05Z",
+  "ts": "2026-12-12T16:58:05Z",
   "gate": "eastGate",
   "type": "arterial-pulse",
   "system": {
     "ram_total_mb": 64069,
-    "ram_avail_mb": 51505,
-    "ram_used_mb": 12564,
-    "load": 0.42,
+    "ram_avail_mb": 51412,
+    "ram_used_mb": 12657,
+    "load": 2.08,
     "disk_pct": 72,
-    "uptime_secs": 358786,
+    "uptime_secs": 360586,
     "gpu": {
       "name": "NVIDIA GeForce RTX 4070",
       "vram_used_mb": 415,
@@ -70,9 +70,9 @@
   },
   "message": "eastGate heart beating. arterial open.",
   "signed": {
-    "message": "eastGate arterial 2026-12-12T16:28:05Z",
-    "message_b64": "ZWFzdEdhdGUgYXJ0ZXJpYWwgMjAyNi0xMi0xMlQxNjoyODowNVo=",
-    "signature": "cQn/4llCFHvNPJuySaHoAfet64hk8kSFur5hM6jbNLr7IRDAEGNKTLii1vzRKzHuIEdIzK51m/zV8WKJ1RarDg==",
+    "message": "eastGate arterial 2026-12-12T16:58:05Z",
+    "message_b64": "ZWFzdEdhdGUgYXJ0ZXJpYWwgMjAyNi0xMi0xMlQxNjo1ODowNVo=",
+    "signature": "AuIL27LShEooe5IbziltT9qnMqCirdiyleIdWH5HLKy4O3vlwoHBycw3lLWf3z1+fAGvSbHrDcfjJjGGgiphCA==",
     "public_key": "TUyhniKXOlgybpddOMhEOpjQjVY2bacsC87MHJYzIDg=",
     "did": "did:key:z6Mks87MN2ZK3Uq1gG9KjFwXjjiWHs6oYZj2jF8HtgxfVaVw",
     "algorithm": "Ed25519",
