@@ -1,21 +1,21 @@
 {
-  "ts": "2026-12-12T17:25:01Z",
+  "ts": "2026-12-12T17:55:01Z",
   "type": "house-heartbeat",
-  "mor": 0.5439,
-  "mor_pct": 54.4,
+  "mor": 0.6063,
+  "mor_pct": 60.6,
   "alive": 1,
   "total": 9,
   "printer_osc": -1,
   "printer_ekg": "FLATLINE \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
   "printer_status": "DEAD",
   "avg_osc": 0.0,
-  "breath_ratio": 0.7266,
-  "total_in_bps": 2347,
-  "total_out_bps": 882,
-  "cpu_load": 0.47,
-  "mem_gb": 12.4,
-  "gpu_temp": 30,
-  "gpu_util": 0,
+  "breath_ratio": 0.4673,
+  "total_in_bps": 2473,
+  "total_out_bps": 2818,
+  "cpu_load": 0.35,
+  "mem_gb": 12.3,
+  "gpu_temp": 31,
+  "gpu_util": 2,
   "cardiac": {
     "router": {
       "avg": null,
@@ -24,8 +24,8 @@
       "osc": -1
     },
     "mikrotik": {
-      "avg": 0.292,
-      "jitter": 0.039,
+      "avg": 0.289,
+      "jitter": 0.044,
       "alive": true,
       "osc": 0.0
     },
@@ -74,9 +74,9 @@
   },
   "components": {
     "device_liveness": 0.1111,
-    "signal_balance": 0.5467,
-    "memory_health": 0.8022,
-    "cpu_calm": 0.9765,
+    "signal_balance": 0.9346,
+    "memory_health": 0.8028,
+    "cpu_calm": 0.9825,
     "osc_stability": 1.0
   }
 }
