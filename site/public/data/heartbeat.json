@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-12T15:25:01Z",
+  "ts": "2026-12-12T15:55:01Z",
   "type": "house-heartbeat",
-  "mor": 0.574,
-  "mor_pct": 57.4,
+  "mor": 0.5698,
+  "mor_pct": 57.0,
   "alive": 1,
   "total": 9,
   "printer_osc": -1,
@@ -12,9 +12,9 @@
   "breath_ratio": 0.6441,
   "total_in_bps": 114,
   "total_out_bps": 62,
-  "cpu_load": 0.4,
+  "cpu_load": 1.11,
   "mem_gb": 12.3,
-  "gpu_temp": 30,
+  "gpu_temp": 31,
   "gpu_util": 0,
   "cardiac": {
     "router": {
@@ -24,8 +24,8 @@
       "osc": -1
     },
     "mikrotik": {
-      "avg": 0.319,
-      "jitter": 0.034,
+      "avg": 0.32,
+      "jitter": 0.035,
       "alive": true,
       "osc": 0.0
     },
@@ -75,8 +75,8 @@
   "components": {
     "device_liveness": 0.1111,
     "signal_balance": 0.7119,
-    "memory_health": 0.8037,
-    "cpu_calm": 0.98,
+    "memory_health": 0.8041,
+    "cpu_calm": 0.9445,
     "osc_stability": 1.0
   }
 }
